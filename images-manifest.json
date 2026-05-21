@@ -1,0 +1,136 @@
+{
+  "generatedAt": "2026-05-18T09:47:05.890Z",
+  "total": 13,
+  "images": [
+    {
+      "id": "look-01",
+      "src": "images/look-01.jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "Look 01",
+        "price": null
+      }
+    },
+    {
+      "id": "look-02",
+      "src": "images/look-02.jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "Look 02",
+        "price": null
+      }
+    },
+    {
+      "id": "look-03",
+      "src": "images/look-03.jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "Look 03",
+        "price": null
+      }
+    },
+    {
+      "id": "look-04",
+      "src": "images/look-04.jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "Look 04",
+        "price": null
+      }
+    },
+    {
+      "id": "太原工业学院鸟瞰图",
+      "src": "images/太原工业学院鸟瞰图.jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "太原工业学院鸟瞰图",
+        "price": null
+      }
+    },
+    {
+      "id": "小鬼--1-",
+      "src": "images/小鬼 (1).jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "小鬼 (1)",
+        "price": null
+      }
+    },
+    {
+      "id": "小鬼--2-",
+      "src": "images/小鬼 (2).jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "小鬼 (2)",
+        "price": null
+      }
+    },
+    {
+      "id": "小鬼--3-",
+      "src": "images/小鬼 (3).jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "小鬼 (3)",
+        "price": null
+      }
+    },
+    {
+      "id": "水獭2",
+      "src": "images/水獭2.jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "水獭2",
+        "price": null
+      }
+    },
+    {
+      "id": "钟馗动漫图--1-",
+      "src": "images/钟馗动漫图 (1).jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "钟馗动漫图 (1)",
+        "price": null
+      }
+    },
+    {
+      "id": "钟馗动漫图--2-",
+      "src": "images/钟馗动漫图 (2).jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "钟馗动漫图 (2)",
+        "price": null
+      }
+    },
+    {
+      "id": "钟馗动漫图--3-",
+      "src": "images/钟馗动漫图 (3).jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "钟馗动漫图 (3)",
+        "price": null
+      }
+    },
+    {
+      "id": "钟馗动漫图--4-",
+      "src": "images/钟馗动漫图 (4).jpg",
+      "caption": {
+        "title": null,
+        "sub": null,
+        "name": "钟馗动漫图 (4)",
+        "price": null
+      }
+    }
+  ]
+}
